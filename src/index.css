@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Share Tech", sans-serif;
+}
+
+.font-h2 {
+    font-family: "Imperial Script", cursive;
+}
